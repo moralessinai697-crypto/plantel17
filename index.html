@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gastronomía Oaxaqueña Saludable">
+    <meta name="keywords" content="Oaxaca, gastronomía, comida saludable, región mixe">
+    <meta name="author" content="Jhonny Sinai Peralta Morales y Cristián Norberto Pérez Martínez">
+
+    <title>Gastronomía Oaxaqueña Saludable</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color:#fff8f0;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background-color:#b22222;
+            color:white;
+            text-align:center;
+            padding:25px;
+        }
+
+        nav{
+            background-color:#8b4513;
+            padding:12px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:10px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:yellow;
+        }
+
+        .contenedor{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+            padding:20px;
+        }
+
+        section{
+            background:white;
+            margin-top:20px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 2px 5px rgba(0,0,0,0.15);
+        }
+
+        h2{
+            color:#8b4513;
+            margin-bottom:10px;
+        }
+
+        h3{
+            margin-top:10px;
+        }
+
+        .galeria{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:20px;
+        }
+
+        .galeria img{
+            width:300px;
+            height:220px;
+            border-radius:10px;
+            border:3px solid #b22222;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:15px;
+        }
+
+        table, th, td{
+            border:1px solid black;
+        }
+
+        th{
+            background-color:#b22222;
+            color:white;
+        }
+
+        th, td{
+            padding:10px;
+            text-align:center;
+        }
+
+        ul{
+            margin-left:25px;
+        }
+
+        footer{
+            background-color:#b22222;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+
+        .platillo{
+            margin-bottom:20px;
+        }
+
+        @media (max-width:768px){
+            .galeria img{
+                width:100%;
+                height:auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍎 Gastronomía Oaxaqueña Saludable 🍽️</h1>
+    <p>Tradición, cultura y alimentación saludable en Oaxaca</p>
+</header>
+
+<nav>
+    <a href="#quees">¿Qué es?</a>
+    <a href="#platillos">Platillos</a>
+    <a href="#beneficios">Beneficios</a>
+    <a href="#region">Región Mixe</a>
+    <a href="#tabla">Ingredientes</a>
+    <a href="#galeria">Galería</a>
+    <a href="#enlaces">Enlaces</a>
+</nav>
+
+<main class="contenedor">
+
+<section id="quees">
+    <h2>¿Qué es la Gastronomía Oaxaqueña Saludable?</h2>
+
+    <p>
+        La gastronomía oaxaqueña es una de las más reconocidas de México debido
+        a su gran variedad de ingredientes, sabores y tradiciones. Muchos de sus
+        platillos se preparan utilizando productos naturales como maíz, frijol,
+        calabaza, chile, hierbas de olor y vegetales cultivados localmente.
+    </p>
+
+    <br>
+
+    <p>
+        Además de ser deliciosa, gran parte de la comida tradicional de Oaxaca
+        puede considerarse saludable porque utiliza ingredientes frescos y poco
+        procesados. Esto permite obtener vitaminas, minerales, proteínas y fibra
+        importantes para una buena alimentación.
+    </p>
+
+    <br>
+
+    <p>
+        En este sitio web presentamos algunos ejemplos de platillos saludables
+        que forman parte de la cultura gastronómica oaxaqueña y que continúan
+        siendo consumidos por muchas familias actualmente.
+    </p>
+</section>
+
+<section id="platillos">
+    <h2>Platillos Tradicionales Saludables</h2>
+
+    <div class="platillo">
+        <h3 style="color:blue;">Caldo de Piedra</h3>
+        <p>
+            Es un platillo prehispánico preparado con pescado, jitomate, cebolla
+            y epazote. Se cocina utilizando piedras calientes que se introducen
+            directamente en el caldo. Es una comida baja en grasas y rica en
+            nutrientes.
+        </p>
+    </div>
+
+    <div class="platillo">
+        <h3 style="color:brown;">Caldo de Guías</h3>
+        <p>
+            Se elabora con guías de calabaza, flor de calabaza, chepil, elote y
+            calabacitas. Es una sopa muy tradicional y nutritiva que aporta
+            vitaminas y minerales al organismo.
+        </p>
+    </div>
+
+    <div class="platillo">
+        <h3 style="color:green;">Tacos de Chapulines</h3>
+        <p>
+            Los chapulines son una fuente importante de proteína, hierro y calcio.
+            Además, son considerados una alternativa sustentable para la
+            alimentación.
+        </p>
+    </div>
+
+    <div class="platillo">
+        <h3 style="color:orange;">Sopa de Nopales</h3>
+        <p>
+            El nopal contiene fibra y ayuda a mantener una buena digestión.
+            También aporta vitaminas y minerales necesarios para el cuerpo.
+        </p>
+    </div>
+
+    <div class="platillo">
+        <h3 style="color:purple;">Memelas al Comal</h3>
+        <p>
+            Son tortillas gruesas de maíz que se preparan con frijol, salsa y
+            queso fresco. Al cocinarse en comal conservan un sabor tradicional
+            y una preparación sencilla.
+        </p>
+    </div>
+</section>
+
+<section id="beneficios">
+    <h2>¿Por qué la Gastronomía Oaxaqueña es Saludable?</h2>
+
+    <ul>
+        <li>Utiliza ingredientes naturales y frescos.</li>
+        <li>Contiene alimentos ricos en fibra.</li>
+        <li>Aporta proteínas de origen vegetal y animal.</li>
+        <li>Promueve el consumo de productos locales.</li>
+        <li>Conserva recetas tradicionales.</li>
+        <li>Reduce el uso de productos industrializados.</li>
+        <li>Incluye una gran variedad de verduras y hierbas.</li>
+    </ul>
+
+    <br>
+
+    <p>
+        Gracias a estas características, muchos platillos tradicionales ayudan
+        a mantener una alimentación equilibrada y a conservar las costumbres
+        gastronómicas del estado.
+    </p>
+</section>
+
+<section id="region">
+    <h2>Importancia de la Gastronomía en la Región Mixe</h2>
+
+    <p>
+        La región Mixe de Oaxaca posee una gran riqueza cultural y gastronómica.
+        Muchas familias continúan preparando alimentos tradicionales utilizando
+        ingredientes cultivados en sus propias comunidades.
+    </p>
+
+    <br>
+
+    <p>
+        Entre los productos más utilizados se encuentran el maíz, el frijol,
+        las hierbas de campo, los quelites y diferentes variedades de chile.
+        Estos ingredientes forman parte de la alimentación diaria de muchas
+        personas.
+    </p>
+
+    <br>
+
+    <p>
+        La gastronomía también representa una parte importante de la identidad
+        cultural de la región, ya que está presente en celebraciones, reuniones
+        familiares y festividades comunitarias.
+    </p>
+</section>
+
+<section id="tabla">
+    <h2>Tabla de Ingredientes y Beneficios</h2>
+
+    <table>
+        <tr>
+            <th>Ingrediente</th>
+            <th>Beneficio</th>
+            <th>Platillo</th>
+        </tr>
+
+        <tr>
+            <td>Maíz</td>
+            <td>Fuente de energía</td>
+            <td>Memelas</td>
+        </tr>
+
+        <tr>
+            <td>Nopal</td>
+            <td>Rico en fibra</td>
+            <td>Sopa de Nopales</td>
+        </tr>
+
+        <tr>
+            <td>Chapulines</td>
+            <td>Proteína natural</td>
+            <td>Tacos de Chapulines</td>
+        </tr>
+
+        <tr>
+            <td>Pescado</td>
+            <td>Proteínas y minerales</td>
+            <td>Caldo de Piedra</td>
+        </tr>
+
+        <tr>
+            <td>Calabaza</td>
+            <td>Vitaminas y antioxidantes</td>
+            <td>Caldo de Guías</td>
+        </tr>
+    </table>
+</section>
+
+<section id="galeria">
+    <h2>Galería de Platillos</h2>
+
+    <div class="galeria">
+
+        <img src="https://tse2.mm.bing.net/th/id/OIP.ExzEYxevmWuhJSy0ezd8vAHaE8?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3.jpg"
+        alt="Caldo de Piedra tradicional">
+
+        <img src="https://tse4.mm.bing.net/th/id/OIP.5Twjvg--0H4_cUqQ_WxRwgHaE7?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3.jpg"
+        alt="Chapulines oaxaqueños">
+
+        <img src="https://tse1.mm.bing.net/th/id/OIP.USERMdsUtUc8_jzabOJ8dQHaF7?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3.jpg"
+        alt="Memelas oaxaqueñas">
+
+    </div>
+
+    <p style="margin-top:15px;">
+        Las imágenes muestran algunos de los alimentos más representativos de la
+        gastronomía oaxaqueña saludable.
+    </p>
+</section>
+
+<section id="enlaces">
+    <h2>Enlaces de Interés</h2>
+
+    <ul>
+        <li>
+            <a href="https://es.wikipedia.org/wiki/Gastronom%C3%ADa_de_Oaxaca" target="_blank">
+                Información sobre la Gastronomía de Oaxaca
+            </a>
+        </li>
+
+        <li>
+            <a href="https://www.gob.mx/agricultura" target="_blank">
+                Secretaría de Agricultura
+            </a>
+        </li>
+
+        <li>
+            <a href="#quees">
+                Regresar al inicio
+            </a>
+        </li>
+    </ul>
+</section>
+
+<section>
+    <h2>Conclusión</h2>
+
+    <p>
+        La gastronomía oaxaqueña saludable es una muestra de la riqueza cultural
+        del estado. Gracias a sus ingredientes naturales y formas tradicionales
+        de preparación, muchos de sus platillos ofrecen beneficios para la salud
+        y al mismo tiempo conservan costumbres que han pasado de generación en
+        generación.
+    </p>
+
+    <br>
+
+    <p>
+        Consideramos que es importante valorar estos alimentos porque forman
+        parte de nuestra identidad y representan una alternativa saludable para
+        las nuevas generaciones.
+    </p>
+    <a href="file:///D:/profe%20cesar/norber.html">Ir a la pagina 2 </a>
+</section>
+
+</main>
+
+<footer>
+    <h3>Datos del Proyecto</h3>
+
+    <p><strong>Autores:</strong> Jhonny Sinai Peralta Morales y Cristián Norberto Pérez Martínez</p>
+
+    <p><strong>Asignatura:</strong> Cultura Digital II</p>
+
+    <p><strong>Plantel:</strong> CECyTEO Plantel 17 "Ayutla"</p>
+
+    <p><strong>Tema:</strong> Gastronomía Oaxaqueña Saludable</p>
+
+    <p><strong>Fecha:</strong> Junio 2026</p>
+</footer>
+
+</body>
+</html>
